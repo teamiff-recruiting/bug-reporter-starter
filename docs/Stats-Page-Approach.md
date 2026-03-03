@@ -1,5 +1,16 @@
 ## Stats Page – Product Thinking Exercise
 
+
+The approach for implementing the Stats page, including metrics, charting
+library choice, and implementation plan, is documented here:
+
+docs/Stats-Page-Approach.md
+
+### Engineering Decisions / Trade-offs
+
+Key engineering decisions, trade-offs, and future improvements are documented here:
+docs/Stats-Page-Approach.md
+
 ### 1. Title & Context
 
 The Stats page provides admins with a snapshot of the bug-report pipeline (refreshed on page load or manual retry): submission volume, workflow state, and issue distribution.
