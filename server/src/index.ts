@@ -10,7 +10,7 @@ import { z } from 'zod';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const app = express();
+export const app = express();
 const PORT = 4000;
 
 const UPLOADS_DIR = path.join(__dirname, '..', 'uploads');
@@ -387,8 +387,10 @@ app.get('/api/health', (_req: Request, res: Response) => {
   res.json({ status: 'ok' });
 });
 
-app.listen(PORT, () => {
-  console.log(`Server running at http://localhost:${PORT}`);
-  console.log(`API available at http://localhost:${PORT}/api`);
-  console.log(`Uploads served at http://localhost:${PORT}/uploads`);
-});
+if (process.env.NODE_ENV !== 'test') {
+  app.listen(PORT, () => {
+    console.log(`Server running at http://localhost:${PORT}`);
+    console.log(`API available at http://localhost:${PORT}/api`);
+    console.log(`Uploads served at http://localhost:${PORT}/uploads`);
+  });
+}

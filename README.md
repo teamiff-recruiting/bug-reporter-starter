@@ -138,7 +138,13 @@ All aggregation helpers are pure functions in `src/utils/stats.ts` — single-pa
 
 ---
 
-## 7. Setup & Run
+## 7. Tests
+
+- **What’s covered:** frontend stats utils (`computeKPIs`, `computeStatusBreakdown`, `computeTrend`), login validation flow, and backend `/api/check-status` behavior.
+- **How to run:** `cd client` then `npm test`; for server `cd server` then `npm test`. If you see a path/Set-Location error (e.g. folder name with special characters), open the terminal already inside `client` or `server` and run `npm test` there.
+- **What to expect:** all tests pass with no TypeScript or lint errors. React Router future flags are set in tests to avoid console warnings.
+
+## 8. Setup & Run
 
 **Prerequisites:** Node.js ≥ 18
 
@@ -187,7 +193,7 @@ npm run dev
 
 ---
 
-## 8. Future Improvements
+## 9. Future Improvements
 
 In priority order:
 
