@@ -64,6 +64,15 @@ Bug Reporter is a A production-oriented full-stack bug reporting platform built 
 - **Export:** one-click CSV download of the user's own reports.
 
 ### Stats Page (`/stats`) — Admin only
+The approach for implementing the Stats page (metrics, charting library,
+and implementation plan) is documented here:
+
+docs/Stats-Page-Approach.md
+
+### Engineering Decisions / Trade-offs
+
+Key engineering decisions, trade-offs, and future improvements are documented in:
+docs/Stats-Page-Approach.md
 
 See full design rationale in [`docs/Stats-Page-Approach.md`](./docs/Stats-Page-Approach.md).
 
