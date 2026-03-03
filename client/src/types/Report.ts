@@ -9,10 +9,3 @@ export interface Report {
   approvedAt?: number;
   attachmentUrl: string;
 }
-
-export interface CreateReportPayload {
-  issueType: string;
-  description: string;
-  contactName: string;
-  contactEmail: string;
-}

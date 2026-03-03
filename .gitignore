@@ -24,3 +24,9 @@ npm-debug.log*
 
 # TypeScript
 *.tsbuildinfo
+
+# Uploaded files (dev/test)
+server/uploads/
+
+# Assignment PDFs/docs (optional)
+*.docx
